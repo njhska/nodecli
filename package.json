@@ -1,0 +1,35 @@
+{
+  "name": "nodecli-gemini-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "bin": {
+    "nodecli": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "beautiful-mermaid": "^1.1.3",
+    "chalk": "^6.0.1",
+    "cli-table3": "^0.6.5",
+    "eventsource-parser": "^4.1.3",
+    "marked": "^18.4.4",
+    "marked-terminal": "^8.0.3",
+    "pg": "^8.23.1",
+    "string-width": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}
